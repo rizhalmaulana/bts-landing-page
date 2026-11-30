@@ -115,7 +115,9 @@
       lbl_addr: "Alamat",
       lbl_web: "Website",
       footer_about: "Menjadi penggerak utama dalam membangun ekosistem bisnis yang terintegrasi dan inovatif berskala nasional.",
-      footer_nav: "Navigasi"
+      footer_nav: "Navigasi",
+      footer_linkedin: "Ikuti di LinkedIn",
+      footer_linkedin_aria: "Kunjungi halaman LinkedIn resmi PT Beyond Talent Service"
     },
 
     en: {
@@ -219,7 +221,9 @@
       lbl_addr: "Address",
       lbl_web: "Website",
       footer_about: "The leading force in building an integrated and innovative national business ecosystem.",
-      footer_nav: "Navigation"
+      footer_nav: "Navigation",
+      footer_linkedin: "Follow on LinkedIn",
+      footer_linkedin_aria: "Visit the official PT Beyond Talent Service LinkedIn page"
     },
 
     zh: {
@@ -323,7 +327,9 @@
       lbl_addr: "地址",
       lbl_web: "网站",
       footer_about: "构建全国性综合创新商业生态系统的主导力量。",
-      footer_nav: "导航"
+      footer_nav: "导航",
+      footer_linkedin: "关注 LinkedIn",
+      footer_linkedin_aria: "访问 PT Beyond Talent Service 官方 LinkedIn 主页"
     }
   };
 
@@ -361,6 +367,11 @@
     document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
       var key = el.getAttribute("data-i18n-html");
       if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var key = el.getAttribute("data-i18n-aria");
+      if (dict[key] !== undefined) el.setAttribute("aria-label", dict[key]);
     });
 
     document.querySelectorAll(".lang-bar button").forEach(function (btn) {

@@ -1418,6 +1418,53 @@ footer.correspondence {
   line-height: 1.65;
 }
 
+.footer-social {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: var(--obsidian-2);
+  border: 1px solid var(--obsidian-rule);
+  border-radius: 3px;
+  color: var(--on-dark);
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  transition: background 0.25s var(--ease), border-color 0.25s var(--ease), color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+.footer-social-link:hover {
+  background: var(--obsidian-3);
+  border-color: var(--gold);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.footer-social-icon {
+  color: var(--gold-bright);
+  flex: none;
+}
+
+.footer-social-arrow {
+  color: var(--on-dark-muted);
+  flex: none;
+  transition: color 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+.footer-social-link:hover .footer-social-arrow {
+  color: var(--gold-bright);
+  transform: translate(2px, -2px);
+}
+
 .footer-col h4 {
   font-family: var(--mono);
   font-size: 11.5px;
